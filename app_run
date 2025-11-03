@@ -1,0 +1,9 @@
+# Example command using 'docker run' for the indexing CLI
+# Assumes the image 'sqope-pdf-qna-fastapi_server' was built by docker-compose
+docker run -it --rm \
+  --network sqope_network \ 
+  -v C:/Users/USER/OneDrive - Bar Ilan University/Documents/home_assignments/AI-PDF-Indexer-1/src/data_test_novatech_q4_2024_report.pdf:/data/report.pdf:ro \ 
+  -e DATABASE_URL=postgresql://user:password@db:5432/sqope_db \
+  sqope-pdf-qna-fastapi_server:latest \ 
+  python indexer_cli.py index /data/report.pdf
+
