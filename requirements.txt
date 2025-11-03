@@ -1,0 +1,20 @@
+# Core requirements for the web server
+fastapi
+uvicorn
+pydantic
+
+# AI and NLP requirements (Langchain)
+langchain
+langchain-community 
+# Choose your preferred LLM library:
+openai 
+# Optional: for local models or Hugging Face agents
+# transformers
+
+# PDF Parsing requirement (Docling)
+docling 
+pypdf 
+
+# Database requirements
+psycopg2-binary # PostgreSQL driver
+sqlalchemy # Python SQL Toolkit and ORM
